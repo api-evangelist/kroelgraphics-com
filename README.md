@@ -1,4 +1,4 @@
-# Kroel Graphics Docs
+# Kroel Graphics
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kroel Graphics Docs is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://kroelgraphics.com/
+Kroel Graphics is a creative studio based in Tijuana, Mexico, offering graphic design, video editing, photography, printing, website development, apps and bots. Founded on January 3, 2013 by Luis, the studio serves clients in Mexico and the USA, delivering visual branding and digital media solutions.
+
+**Areas:** Company · Graphics · Design · Video · Photography · Web
+
+## Kroel Graphics on APIs.io
+
+Everything profiled for Kroel Graphics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kroelgraphics-com/](https://apis.io/providers/kroelgraphics-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Kroel Graphics Ask API](https://apis.io/apis/kroelgraphics-com/kroelgraphics-com-ask-api/) — The Ask API from Kroel Graphics, for ask.
+- [Kroel Graphics Contacto API](https://apis.io/apis/kroelgraphics-com/kroelgraphics-com-contacto-api/) — The Contacto API from Kroel Graphics, for contacto.
+- [Kroel Graphics Cotizaciones API](https://apis.io/apis/kroelgraphics-com/kroelgraphics-com-cotizaciones-api/) — The Cotizaciones API from Kroel Graphics, for cotizaciones.
+- [Kroel Graphics Health API](https://apis.io/apis/kroelgraphics-com/kroelgraphics-com-health-api/) — The Health API from Kroel Graphics, for health.
+- [Kroel Graphics Precios API](https://apis.io/apis/kroelgraphics-com/kroelgraphics-com-precios-api/) — The Precios API from Kroel Graphics, for precios.
+- [Kroel Graphics Servicios API](https://apis.io/apis/kroelgraphics-com/kroelgraphics-com-servicios-api/) — The Servicios API from Kroel Graphics, for servicios.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Kroel Graphics Agentic Access](https://apis.io/agentic-access/kroelgraphics-com/kroelgraphics-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Contacto](https://apis.io/schemas/kroelgraphics-com/kroelgraphics-com-contacto/)
+- [EstadoCotizacion](https://apis.io/schemas/kroelgraphics-com/kroelgraphics-com-estado-cotizacion/)
+- [ListaPrecios](https://apis.io/schemas/kroelgraphics-com/kroelgraphics-com-lista-precios/)
+- [ListaServicios](https://apis.io/schemas/kroelgraphics-com/kroelgraphics-com-lista-servicios/)
+- [Respuesta](https://apis.io/schemas/kroelgraphics-com/kroelgraphics-com-respuesta/)
+- [SolicitudCotizacion](https://apis.io/schemas/kroelgraphics-com/kroelgraphics-com-solicitud-cotizacion/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kroelgraphics Com Context](https://apis.io/jsonld/kroelgraphics-com/kroelgraphics-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kroel Graphics API Rules](https://apis.io/rules/kroelgraphics-com/kroelgraphics-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kroel Graphics Authentication](https://apis.io/security/kroelgraphics-com/kroelgraphics-com-authentication/)
+- [Kroel Graphics Domain Security](https://apis.io/security/kroelgraphics-com/kroelgraphics-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Kroel Graphics Plans Pricing](https://apis.io/plans/kroelgraphics-com/kroelgraphics-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://kroelgraphics.com/)
+- [Documentation](https://kroelgraphics.com/docs/mcp/server-card)
+- [API reference](https://kroelgraphics.com/developers)
+- [Pricing](https://kroelgraphics.com/pricing)
+- [Privacy policy](https://kroelgraphics.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 49.5** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 61.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 40.0 |
+
+**Agent readiness 59.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kroelgraphics-com/](https://apis.io/providers/kroelgraphics-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Kroel Graphics: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/kroelgraphics-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
